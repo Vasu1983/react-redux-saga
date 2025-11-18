@@ -35,7 +35,7 @@ const ItemList = () => {
 
   const handleAdd = () => {
     dispatch(resetItems());
-    // dispatch(fetchItemsStart({ limit: LIMIT }));
+    dispatch(fetchItemsStart({ limit: LIMIT }));
   };
 
  return (
